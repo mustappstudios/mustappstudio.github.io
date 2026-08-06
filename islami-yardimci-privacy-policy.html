@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – İslami Yardımcı</title>
+  <meta name="description" content="Privacy Policy for the İslami Yardımcı application." />
+  <meta name="theme-color" content="#08080F" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #08080F;
+      --surface: #0F1A18;
+      --border:  rgba(255,255,255,0.07);
+      --primary: #00C6A9;
+      --text:    #E8F0EF;
+      --muted:   rgba(232,240,239,0.60);
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+    }
+    header a {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      width: fit-content;
+    }
+    .logo-mark {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, #00C6A9, #009E88);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 16px;
+      color: #000;
+      flex-shrink: 0;
+    }
+    .logo-text { font-weight: 700; font-size: 17px; }
+
+    .hero {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 56px 24px 40px;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(0,198,169,0.12);
+      color: var(--primary);
+      border: 1px solid rgba(0,198,169,0.25);
+      border-radius: 100px;
+      padding: 5px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 5vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .hero h1 span { color: var(--primary); }
+    .updated { font-size: 13px; color: rgba(232,240,239,0.35); margin-top: 8px; }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    .intro {
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 40px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section { margin-bottom: 36px; }
+    .section h2 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 12px;
+    }
+    .section p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+    .section p:last-child { margin-bottom: 0; }
+    .section a { color: var(--primary); text-decoration: none; }
+    .section a:hover { text-decoration: underline; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    ul li {
+      color: var(--muted);
+      font-size: 15px;
+      padding-left: 20px;
+      position: relative;
+    }
+    ul li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-size: 13px;
+      top: 3px;
+    }
+
+    .contact-box {
+      margin-top: 40px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .contact-box span {
+      font-size: 13px;
+      color: rgba(232,240,239,0.35);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 600;
+    }
+    .contact-box strong { font-size: 15px; color: var(--text); font-weight: 600; }
+    .contact-box a {
+      color: var(--primary);
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+      color: rgba(232,240,239,0.3);
+    }
+    footer a { color: var(--primary); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="/">
+      <div class="logo-mark">M</div>
+      <span class="logo-text">MustApp Studio</span>
+    </a>
+  </header>
+
+  <div class="hero">
+    <div class="hero-badge">Legal</div>
+    <h1>Privacy Policy –<br><span>İslami Yardımcı</span></h1>
+    <p class="updated">Last updated: August 6, 2026</p>
+  </div>
+
+  <main>
+
+    <p class="intro">
+      İslami Yardımcı, developed by MustApp Studio, respects your privacy. This Privacy Policy explains how your data is handled when you use our application.
+    </p>
+
+    <div class="section">
+      <h2>1. Information We Collect</h2>
+      <p>İslami Yardımcı does not require account creation. It does not collect your name, email address, phone number, contacts, photos, camera or microphone data, health data, or financial information.</p>
+      <p>The app contains no advertising. It uses no analytics, user tracking, or crash reporting tools; no third-party component serving these purposes is present in the app.</p>
+      <p>We operate no servers of our own. We do not collect, store, or process your personal data.</p>
+    </div>
+
+    <div class="section">
+      <h2>2. Your Location</h2>
+      <p>If you grant permission, the app uses your location for the following purposes:</p>
+      <ul>
+        <li>Calculating prayer times and pre-dawn/sunset fasting times for your location</li>
+        <li>Calculating the direction of the qibla</li>
+        <li>Listing mosques near you</li>
+      </ul>
+      <p>Prayer times and the qibla direction are calculated astronomically, entirely on your device. Your location is not sent anywhere for these calculations, and no internet connection is required.</p>
+      <p>The single exception is the Mosque Finder feature: in order to list nearby mosques, your coordinates are sent to the Overpass API, the query infrastructure of the open-source mapping project OpenStreetMap. While the map is displayed, tile images for the area you are viewing are also downloaded from OpenStreetMap servers. These requests are made only when you open the Mosque Finder screen; elsewhere in the app your location never leaves your device.</p>
+      <p>You are not required to grant location permission. If you decline, the app continues to work using the centre coordinates of a city you select.</p>
+    </div>
+
+    <div class="section">
+      <h2>3. Data Stored on Your Device</h2>
+      <p>All data you create within the app is stored only on your device and is never transmitted to us or to any third party:</p>
+      <ul>
+        <li>Your prayer time settings (calculation method, school of thought, city preference)</li>
+        <li>Your fasting log</li>
+        <li>Your dhikr counter and history</li>
+        <li>Your hadith and supplication favourites</li>
+        <li>Your Quran reading preferences, last reading position, and downloaded text cache</li>
+        <li>Your theme and notification preferences</li>
+      </ul>
+      <p>When you delete the app from your device, all of this data is deleted with it. Because we hold no backup of it, we are unable to restore it for you.</p>
+    </div>
+
+    <div class="section">
+      <h2>4. Third-Party Services</h2>
+      <p>The app connects to the following services only when you use the relevant features. No identifying information is sent to these services; no account, username, or device identifier is transmitted.</p>
+      <ul>
+        <li><strong>api.quran.com</strong> (Quran Foundation) — Quran text and translation. The text is downloaded once and stored on your device; no further requests are made on subsequent launches.</li>
+        <li><strong>verses.quran.com</strong> — Audio files for recitation. These files are not downloaded; they are streamed while you listen.</li>
+        <li><strong>overpass-api.de</strong> (OpenStreetMap) — Searching for nearby mosques. Your coordinates are transmitted only with this request.</li>
+        <li><strong>tile.openstreetmap.org</strong> (OpenStreetMap) — Map imagery.</li>
+      </ul>
+      <p>For the privacy practices of these services, please see the <a href="https://quran.com/privacy" target="_blank" rel="noopener">Quran.com Privacy Policy</a> and the <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap Foundation Privacy Policy</a>.</p>
+      <p>When you request directions or tap a source link, your device's maps application or browser opens. From that point onward, the privacy policy of that application applies.</p>
+    </div>
+
+    <div class="section">
+      <h2>5. Notifications</h2>
+      <p>Prayer time notifications are scheduled on your device and triggered on your device. No server or push notification service is used to deliver them; consequently, no notification token is generated for your device and none is transmitted anywhere.</p>
+    </div>
+
+    <div class="section">
+      <h2>6. Data Sharing</h2>
+      <p>We do not sell, rent, or share your personal data for marketing purposes. Since no data reaches us, there is no data for us to share. The only information sent to third parties consists of the requests described in section 4 above, which are necessary solely for the relevant feature to function.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Children's Privacy</h2>
+      <p>İslami Yardımcı is intended for a general audience and is not directed specifically at children under 13. We do not knowingly collect personal information from children. The app does not collect personal information from any user.</p>
+    </div>
+
+    <div class="section">
+      <h2>8. Your Rights</h2>
+      <p>Because your data resides solely on your own device, it is entirely under your control. You can change your settings, delete your records from within the app, or permanently erase all data by uninstalling the app.</p>
+      <p>As we collect no data from you, there is no need to contact us with an access, correction, or deletion request; you can carry out these actions directly on your device.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. About the Content</h2>
+      <p>Quran text and translation are provided by Quran Foundation sources, and mosque data by OpenStreetMap. As mosque data is contributed by volunteers, it may be incomplete or out of date in some regions; you can report corrections via the link provided within the app.</p>
+    </div>
+
+    <div class="section">
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy if needed. Changes will be reflected on this page and the "last updated" date above will be revised.</p>
+    </div>
+
+    <div class="contact-box">
+      <span>11. Contact</span>
+      <strong>MustApp Studio</strong>
+      <a href="mailto:mustappofficial@gmail.com">mustappofficial@gmail.com</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 MustApp Studio · <a href="/">mustappstudio.com</a></p>
+  </footer>
+
+</body>
+</html>

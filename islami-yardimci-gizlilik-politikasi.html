@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası – İslami Yardımcı</title>
+  <meta name="description" content="İslami Yardımcı uygulaması için Gizlilik Politikası." />
+  <meta name="theme-color" content="#08080F" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #08080F;
+      --surface: #0F1A18;
+      --border:  rgba(255,255,255,0.07);
+      --primary: #00C6A9;
+      --text:    #E8F0EF;
+      --muted:   rgba(232,240,239,0.60);
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+    }
+    header a {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      width: fit-content;
+    }
+    .logo-mark {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, #00C6A9, #009E88);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 16px;
+      color: #000;
+      flex-shrink: 0;
+    }
+    .logo-text { font-weight: 700; font-size: 17px; }
+
+    .hero {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 56px 24px 40px;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(0,198,169,0.12);
+      color: var(--primary);
+      border: 1px solid rgba(0,198,169,0.25);
+      border-radius: 100px;
+      padding: 5px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 5vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .hero h1 span { color: var(--primary); }
+    .updated { font-size: 13px; color: rgba(232,240,239,0.35); margin-top: 8px; }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    .intro {
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 40px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section { margin-bottom: 36px; }
+    .section h2 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 12px;
+    }
+    .section p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+    .section p:last-child { margin-bottom: 0; }
+    .section a { color: var(--primary); text-decoration: none; }
+    .section a:hover { text-decoration: underline; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    ul li {
+      color: var(--muted);
+      font-size: 15px;
+      padding-left: 20px;
+      position: relative;
+    }
+    ul li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-size: 13px;
+      top: 3px;
+    }
+
+    .contact-box {
+      margin-top: 40px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .contact-box span {
+      font-size: 13px;
+      color: rgba(232,240,239,0.35);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 600;
+    }
+    .contact-box strong { font-size: 15px; color: var(--text); font-weight: 600; }
+    .contact-box a {
+      color: var(--primary);
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+      color: rgba(232,240,239,0.3);
+    }
+    footer a { color: var(--primary); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="/">
+      <div class="logo-mark">M</div>
+      <span class="logo-text">MustApp Studio</span>
+    </a>
+  </header>
+
+  <div class="hero">
+    <div class="hero-badge">Yasal</div>
+    <h1>Gizlilik Politikası –<br><span>İslami Yardımcı</span></h1>
+    <p class="updated">Son güncelleme: 6 Ağustos 2026</p>
+  </div>
+
+  <main>
+
+    <p class="intro">
+      MustApp Studio tarafından geliştirilen İslami Yardımcı uygulaması gizliliğinize saygı duyar. Bu Gizlilik Politikası, uygulamayı kullanırken verilerinizin nasıl işlendiğini açıklar.
+    </p>
+
+    <div class="section">
+      <h2>1. Topladığımız Bilgiler</h2>
+      <p>İslami Yardımcı hesap oluşturmanızı gerektirmez. Adınızı, e-posta adresinizi, telefon numaranızı, kişilerinizi, fotoğraflarınızı, kamera veya mikrofon verinizi, sağlık verinizi ya da finansal bilgilerinizi toplamaz.</p>
+      <p>Uygulamada reklam bulunmaz. Analitik, kullanıcı takibi veya çökme raporlama araçları kullanılmaz; uygulamada bu amaçlarla çalışan hiçbir üçüncü taraf bileşeni yoktur.</p>
+      <p>Bize ait bir sunucu bulunmamaktadır. Kişisel verilerinizi toplamıyor, saklamıyor veya işlemiyoruz.</p>
+    </div>
+
+    <div class="section">
+      <h2>2. Konum Bilginiz</h2>
+      <p>Uygulama, izin vermeniz hâlinde konumunuzu şu amaçlarla kullanır:</p>
+      <ul>
+        <li>Namaz vakitlerini ve imsak/iftar saatlerini bulunduğunuz yere göre hesaplamak</li>
+        <li>Kıble yönünü hesaplamak</li>
+        <li>Yakınınızdaki camileri listelemek</li>
+      </ul>
+      <p>Namaz vakitleri ve kıble yönü tamamen cihazınızda, astronomik olarak hesaplanır. Bu hesaplamalar için konumunuz cihazınızdan hiçbir yere gönderilmez ve internet bağlantısı gerekmez.</p>
+      <p>Tek istisna Cami Bulucu özelliğidir: yakındaki camileri listeleyebilmek için koordinatlarınız, açık kaynaklı harita servisi OpenStreetMap'in sorgu altyapısı olan Overpass API'ye iletilir. Harita görüntülenirken de baktığınız bölgenin karo görselleri OpenStreetMap sunucularından indirilir. Bu istekler yalnızca Cami Bulucu ekranını açtığınızda yapılır; uygulamanın diğer bölümlerinde konumunuz dışarı çıkmaz.</p>
+      <p>Konum izni vermek zorunda değilsiniz. İzin vermezseniz uygulama, seçtiğiniz şehrin merkez koordinatlarını kullanarak çalışmaya devam eder.</p>
+    </div>
+
+    <div class="section">
+      <h2>3. Cihazınızda Saklanan Veriler</h2>
+      <p>Uygulama içinde oluşturduğunuz tüm veriler yalnızca cihazınızda saklanır ve bize ya da üçüncü bir tarafa hiçbir zaman iletilmez:</p>
+      <ul>
+        <li>Namaz vakti ayarlarınız (hesaplama yöntemi, mezhep, şehir tercihi)</li>
+        <li>Oruç günlüğünüz</li>
+        <li>Zikirmatik sayacınız ve geçmişiniz</li>
+        <li>Hadis ve dua favorileriniz</li>
+        <li>Kur'an okuma tercihleriniz, kaldığınız yer ve indirilmiş metin önbelleği</li>
+        <li>Tema ve bildirim tercihleriniz</li>
+      </ul>
+      <p>Uygulamayı cihazınızdan sildiğinizde bu verilerin tamamı silinir. Bu verilerin bizde bir yedeği bulunmadığı için tarafımızca geri getirilmesi mümkün değildir.</p>
+    </div>
+
+    <div class="section">
+      <h2>4. Üçüncü Taraf Servisler</h2>
+      <p>Uygulama, yalnızca ilgili özellikleri kullandığınızda aşağıdaki servislere bağlanır. Bu servislere kimliğinizi belirleyen hiçbir bilgi gönderilmez; hesap, kullanıcı adı veya cihaz kimliği iletilmez.</p>
+      <ul>
+        <li><strong>api.quran.com</strong> (Quran Foundation) — Kur'an-ı Kerim metni ve meali. Metin bir kez indirilip cihazınızda saklanır, sonraki açılışlarda tekrar istek yapılmaz.</li>
+        <li><strong>verses.quran.com</strong> — Sesli okuma için ses dosyaları. Bu dosyalar indirilmez, dinlediğiniz sürece akıtılır.</li>
+        <li><strong>overpass-api.de</strong> (OpenStreetMap) — Yakındaki camilerin aranması. Koordinatlarınız yalnızca bu istekle iletilir.</li>
+        <li><strong>tile.openstreetmap.org</strong> (OpenStreetMap) — Harita görselleri.</li>
+      </ul>
+      <p>Bu servislerin kendi gizlilik uygulamaları için <a href="https://quran.com/privacy" target="_blank" rel="noopener">Quran.com Gizlilik Politikası</a> ve <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap Vakfı Gizlilik Politikası</a> sayfalarına bakabilirsiniz.</p>
+      <p>Yol tarifi aldığınızda veya kaynak bağlantılarına dokunduğunuzda cihazınızın harita uygulaması ya da tarayıcısı açılır. Bu noktadan sonra ilgili uygulamanın kendi gizlilik politikası geçerlidir.</p>
+    </div>
+
+    <div class="section">
+      <h2>5. Bildirimler</h2>
+      <p>Namaz vakti bildirimleri cihazınızda planlanır ve cihazınızda tetiklenir. Bildirim gönderimi için bir sunucu ya da anlık bildirim (push) servisi kullanılmaz; bu nedenle cihazınıza ait bir bildirim kimliği (token) oluşturulmaz ve hiçbir yere iletilmez.</p>
+    </div>
+
+    <div class="section">
+      <h2>6. Veri Paylaşımı</h2>
+      <p>Kişisel verinizi satmıyoruz, kiralamıyoruz ve pazarlama amacıyla paylaşmıyoruz. Bize ulaşan bir veri olmadığı için paylaşabileceğimiz bir veri de bulunmamaktadır. Üçüncü taraflara giden tek bilgi, yukarıda 4. bölümde açıklanan ve yalnızca ilgili özelliğin çalışması için gereken isteklerdir.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Çocukların Gizliliği</h2>
+      <p>İslami Yardımcı genel kitleye yöneliktir ve 13 yaş altı çocuklara özel olarak yönlendirilmemiştir. Çocuklardan bilerek kişisel bilgi toplamıyoruz. Uygulama zaten hiçbir kullanıcıdan kişisel bilgi toplamamaktadır.</p>
+    </div>
+
+    <div class="section">
+      <h2>8. Haklarınız</h2>
+      <p>Verileriniz yalnızca kendi cihazınızda bulunduğu için tamamen sizin kontrolünüzdedir. Uygulama içinden ayarlarınızı değiştirebilir, kayıtlarınızı silebilir veya uygulamayı kaldırarak tüm verileri kalıcı olarak silebilirsiniz.</p>
+      <p>Sizden veri toplamadığımız için erişim, düzeltme veya silme talebiyle bize başvurmanıza gerek yoktur; bu işlemleri doğrudan cihazınızdan yapabilirsiniz.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. İçerik Hakkında</h2>
+      <p>Kur'an-ı Kerim metni ve meali Quran Foundation kaynaklarından, cami verileri OpenStreetMap'ten sağlanmaktadır. Cami verileri gönüllü katkısıyla oluştuğu için bazı bölgelerde eksik veya güncel olmayabilir; uygulama içindeki bağlantı üzerinden düzeltme bildirebilirsiniz.</p>
+    </div>
+
+    <div class="section">
+      <h2>10. Politika Değişiklikleri</h2>
+      <p>Bu Gizlilik Politikasını gerektiğinde güncelleyebiliriz. Değişiklikler bu sayfada yansıtılacak ve yukarıdaki "son güncelleme" tarihi yenilenecektir.</p>
+    </div>
+
+    <div class="contact-box">
+      <span>11. İletişim</span>
+      <strong>MustApp Studio</strong>
+      <a href="mailto:mustappofficial@gmail.com">mustappofficial@gmail.com</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 MustApp Studio · <a href="/">mustappstudio.com</a></p>
+  </footer>
+
+</body>
+</html>
